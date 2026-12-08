@@ -40,7 +40,7 @@ http://maxotts.maxdigitaltv.com/x-media/C245/master.m3u8
 #EXTINF:-1 tvg-name="Star Sports 1" group-title="Sports",Star Sports 1
 http://maxotts.maxdigitaltv.com/x-media/C248/master.m3u8
 #EXTINF:-1 tvg-name="Bein Sports Xtra" group-title="Sports",Bein Sports Xtra
-https://bein-esp-xumo.amagi.tv/playlistR1080p.m3u8
+https://bein-xtra-bein.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-name="Nagorik Tv" group-title="Sports",Nagorik Tv
 https://box.bbaria.net/Nagorik_TV/tracks-v1a1/mono.m3u8
 #EXTINF:-1 tvg-name="Cbs Sports" group-title="Sports",Cbs Sports
@@ -64,9 +64,15 @@ http://181.78.79.131:8000/play/a0q9
 #EXTINF:-1 tvg-name="Arena 4" group-title="Sports",Arena 4
 http://88.212.7.14/live/arena4/index.m3u8
 #EXTINF:-1 tvg-name="On Sports Hd" group-title="Sports",On Sports Hd
-http://88.212.7.14/live/arena4/index.m3u8
+http://antm.dynu.net:14285/rtp/232.84.1.208:9222
+#EXTINF:-1 tvg-name="On Sports +" group-title="Sports",On Sports+
+http://antm.dynu.net:14285/rtp/232.84.1.220:9294
+#EXTINF:-1 tvg-name="On 2" group-title="Sports",On 2
+https://r.il.cdn-redge.media/livehls/oil/freetv/live/one_2/live.livx/playlist.m3u8
 #EXTINF:-1 tvg-name="Mu Tv" group-title="Sports",Mu Tv
 https://fastly.live.brightcove.com/6374054671112/eu-west-1/6058004203001/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJob3N0IjoiYXplMnp5LmVncmVzcy55ODN1ZWIiLCJhY2NvdW50X2lkIjoiNjA1ODAwNDIwMzAwMSIsImVobiI6ImZhc3RseS5saXZlLmJyaWdodGNvdmUuY29tIiwiaXNzIjoiYmxpdmUtcGxheWJhY2stc291cmNlLWFwaSIsInN1YiI6InBhdGhtYXB0b2tlbiIsImF1ZCI6WyI2MDU4MDA0MjAzMDAxIl0sImp0aSI6IjYzNzQwNTQ2NzExMTIifQ.3FmuTna3DAmY7xlhK5fk6LMrosrtrR5VsU2QOgYO5y4/playlist-hls.m3u8
+#EXTINF:-1 tvg-name="Rma Tv" group-title="Sports",Rma Tv
+http://88.212.15.50/live/real_madrid_tv/index.m3u8
 #EXTINF:-1 tvg-name="Match 4" group-title="Sports",Match 4
 http://141.94.193.53/Match4_HD/index.m3u8
 
